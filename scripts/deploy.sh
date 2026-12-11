@@ -17,7 +17,7 @@ BASE_NAME="${BASE_NAME:-zspproto}"
 [ -n "${SUBSCRIPTION_ID:-}" ] && az account set --subscription "$SUBSCRIPTION_ID"
 
 if [[ "${ANTHROPIC_API_KEY:-}" == '$('* ]]; then ANTHROPIC_API_KEY=""; fi  # unset Azure DevOps variable
-if [ -z "${ANTHROPIC_API_KEY+x}" ] && [ -t 0 ]; then
+if [ -z "${ANTHROPIC_API_KEY+x}" ] && [ -t 0 ] && [ "${NO_KEY_PROMPT:-0}" != "1" ]; then
   read -r -s -p "Anthropic API key (blank = set it later in the app under Settings): " ANTHROPIC_API_KEY; echo
 fi
 

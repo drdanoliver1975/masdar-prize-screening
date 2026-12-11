@@ -15,14 +15,15 @@ param(
   [string]$AiModel = "claude-opus-5-5",
   [ValidateSet("low","medium","high","xhigh","max")] [string]$AiEffort = "medium",
   [ValidateSet("auto","claude","simulated")] [string]$AiMode = "auto",
-  [switch]$SkipInfra, [switch]$SkipCode, [switch]$NoRedirectUpdate
+  [switch]$SkipInfra, [switch]$SkipCode, [switch]$NoRedirectUpdate,
+  [switch]$NoKeyPrompt   # set the key later in the app (Criteria and AI settings)
 )
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 if ($SubscriptionId) { az account set --subscription $SubscriptionId }
 
 $key = $env:ANTHROPIC_API_KEY
-if (-not $key) {
+if (-not $key -and -not $NoKeyPrompt) {
   $sec = Read-Host "Anthropic API key (blank = set it later in the app under Settings)" -AsSecureString
   $key = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec))
 }
