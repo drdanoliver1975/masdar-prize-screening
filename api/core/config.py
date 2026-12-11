@@ -60,7 +60,9 @@ class Settings:
 
     @staticmethod
     def anthropic_key() -> str:
-        return os.environ.get("ANTHROPIC_API_KEY", "")
+        from .apikey import get_key  # environment override, then Key Vault (cached)
+
+        return get_key()
 
     @classmethod
     def effective_ai_mode(cls) -> str:

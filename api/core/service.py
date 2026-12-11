@@ -9,7 +9,7 @@ import threading
 import traceback
 from datetime import datetime, timezone
 
-from . import ai, checks as rules
+from . import ai, apikey, checks as rules
 from .auth import ALL_ROLES, DEMO_USERS, ROLE_ADMIN, ROLE_INTAKE, ROLE_LABELS, ROLE_REVIEWER, AuthError, User, authenticate
 from .config import settings
 from .criteria import CRITERIA, CRITERIA_KEYS, DECISIONS, weighted_total
@@ -471,6 +471,36 @@ def h_usage(user, body, params):
                        "overBudget": sum(1 for r in real if (r["tokens"] or 0) > settings.ai_token_budget)}}
 
 
+def _admin(user):
+    if not user.is_admin:
+        raise ApiError(403, "Only admins can manage the API key")
+
+
+def h_key_status(user, body, params):
+    _admin(user)
+    return apikey.status()
+
+
+def h_key_set(user, body, params):
+    _admin(user)
+    try:
+        st = apikey.set_key(body.get("key", ""), user.name)
+    except apikey.KeyError_ as e:
+        raise ApiError(400, str(e))
+    audit("SYSTEM", user.name, "API key set", f"Anthropic key ending {st.get('last4', '')} saved to Key Vault")
+    return st
+
+
+def h_key_remove(user, body, params):
+    _admin(user)
+    try:
+        st = apikey.remove_key(user.name)
+    except apikey.KeyError_ as e:
+        raise ApiError(400, str(e))
+    audit("SYSTEM", user.name, "API key removed", "Anthropic key deleted from Key Vault (soft delete)")
+    return st
+
+
 # ------------------------------------------------------------------ routing
 ROUTES = [
     ("GET", r"config", h_config, False),
@@ -490,6 +520,9 @@ ROUTES = [
     ("POST", r"applications/(?P<id>[A-Za-z0-9-]+)/decision", h_decision, True),
     ("POST", r"applications/(?P<id>[A-Za-z0-9-]+)/reopen", h_reopen, True),
     ("GET", r"usage", h_usage, True),
+    ("GET", r"settings/ai-key", h_key_status, True),
+    ("PUT", r"settings/ai-key", h_key_set, True),
+    ("POST", r"settings/ai-key/remove", h_key_remove, True),
 ]
 
 

@@ -23,7 +23,7 @@ if ($SubscriptionId) { az account set --subscription $SubscriptionId }
 
 $key = $env:ANTHROPIC_API_KEY
 if (-not $key) {
-  $sec = Read-Host "Anthropic API key (blank = keep current / simulated)" -AsSecureString
+  $sec = Read-Host "Anthropic API key (blank = set it later in the app under Settings)" -AsSecureString
   $key = [Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec))
 }
 

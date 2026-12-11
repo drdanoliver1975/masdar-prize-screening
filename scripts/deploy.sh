@@ -18,7 +18,7 @@ BASE_NAME="${BASE_NAME:-zspproto}"
 
 if [[ "${ANTHROPIC_API_KEY:-}" == '$('* ]]; then ANTHROPIC_API_KEY=""; fi  # unset Azure DevOps variable
 if [ -z "${ANTHROPIC_API_KEY+x}" ] && [ -t 0 ]; then
-  read -r -s -p "Anthropic API key (blank = keep current / simulated): " ANTHROPIC_API_KEY; echo
+  read -r -s -p "Anthropic API key (blank = set it later in the app under Settings): " ANTHROPIC_API_KEY; echo
 fi
 
 if [ "${SKIP_INFRA:-0}" != "1" ]; then

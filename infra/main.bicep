@@ -1,8 +1,8 @@
 // Zayed Sustainability Prize - AI screening prototype
 // One resource group: storage (tables, blobs, queue), Key Vault (Anthropic key), App Insights and a
 // Flex Consumption Function App that serves both the API and the UI. No secrets in this file:
-// the Anthropic key is written to Key Vault by the deploy script or pipeline, and the app reads it
-// through a Key Vault reference with its managed identity.
+// the Anthropic key lives only in Key Vault. An Admin saves it from the app's Settings screen (or the
+// deploy script writes it), and the app reads it with its managed identity.
 
 targetScope = 'resourceGroup'
 
@@ -66,7 +66,6 @@ var roles = {
   blobOwner: 'b7e6dc6d-f1e8-4753-8033-0f276bb0955b'
   queueContributor: '974c5e8b-45b9-4653-ba55-5f855dd0fb88'
   tableContributor: '0a9a7e1f-b9d0-4cc4-a60d-0319b160aaa3'
-  kvSecretsUser: '4633458b-17de-408a-b874-0445c86b69e6'
   kvSecretsOfficer: 'b86a8fe4-44ce-4948-aee5-eccb2c155cd7'
   metricsPublisher: '3913510d-42f4-4e42-8a64-420c390055eb'
 }
@@ -217,7 +216,7 @@ resource app 'Microsoft.Web/sites@2024-04-01' = {
         { name: 'AI_MODEL', value: aiModel }
         { name: 'AI_EFFORT', value: aiEffort }
         { name: 'AI_TOKEN_BUDGET', value: string(aiTokenBudget) }
-        { name: 'ANTHROPIC_API_KEY', value: '@Microsoft.KeyVault(VaultName=${kv.name};SecretName=anthropic-api-key)' }
+        { name: 'KEY_VAULT_URL', value: kv.properties.vaultUri } // the app reads the Anthropic key here; Admins set it in Settings
       ]
     }
   }
@@ -242,10 +241,11 @@ resource raTable 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
   properties: { principalId: app.identity.principalId, principalType: 'ServicePrincipal', roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', roles.tableContributor) }
 }
 
+// Secrets Officer (not just User) so Admins can save, replace and remove the key from the Settings screen.
 resource raKv 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
   scope: kv
-  name: guid(kv.id, app.id, roles.kvSecretsUser)
-  properties: { principalId: app.identity.principalId, principalType: 'ServicePrincipal', roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', roles.kvSecretsUser) }
+  name: guid(kv.id, app.id, roles.kvSecretsOfficer)
+  properties: { principalId: app.identity.principalId, principalType: 'ServicePrincipal', roleDefinitionId: subscriptionResourceId('Microsoft.Authorization/roleDefinitions', roles.kvSecretsOfficer) }
 }
 
 resource raMetrics 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
@@ -263,4 +263,5 @@ resource raDeployerKv 'Microsoft.Authorization/roleAssignments@2022-04-01' = if 
 output functionAppName string = app.name
 output appUrl string = 'https://${app.properties.defaultHostName}'
 output keyVaultName string = kv.name
+output keyVaultUrl string = kv.properties.vaultUri
 output storageAccountName string = storage.name

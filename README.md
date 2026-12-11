@@ -46,6 +46,14 @@ Azure Storage (managed identity only)                          Key Vault: anthro
   The **AI usage and cost** page shows actual tokens and cost per analysis.
 * With no key configured (`AI_MODE=auto`), the app runs a clearly labelled offline simulation so it can be demonstrated.
 
+### The API key lives in Key Vault
+
+An Admin pastes the key in **Criteria and AI settings → Anthropic API key**. The app checks it with Anthropic, writes it to the
+`anthropic-api-key` secret in Key Vault, and from then on shows only the last four characters, who set it and when (Replace and
+Remove are there too; removal is a soft delete). The app reads the key from the vault on each analysis (cached 5 minutes) with its
+managed identity in Azure, or with your `az login` locally when `KEY_VAULT_URL` is set. An `ANTHROPIC_API_KEY` environment
+variable, if present, overrides the vault for local testing.
+
 ## Run it locally (no Azure needed)
 
 ```bash
@@ -53,7 +61,8 @@ python -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activ
 pip install -r api/requirements.txt
 python scripts/dev_server.py                       # http://localhost:7071, demo sign-in, simulated AI
 ANTHROPIC_API_KEY=sk-ant-... python scripts/dev_server.py   # real Claude analysis
-python -m pytest -q                                # 25 tests, offline
+python -m pytest -q                                # 30 tests, offline
+$env:KEY_VAULT_URL="https://<vault>.vault.azure.net/"; python scripts/dev_server.py   # local app using the key in Key Vault (after az login)
 ```
 
 The dev server uses `AUTH_MODE=demo` (a persona picker instead of Entra ID) and stores data in `.localdata/`.
@@ -71,7 +80,7 @@ RESOURCE_GROUP=rg-zsp-prototype ENTRA_CLIENT_ID=<id> ./scripts/deploy.sh
 # PowerShell 7: ./scripts/deploy.ps1 -ResourceGroup rg-zsp-prototype -EntraClientId <id>
 ```
 
-`deploy` creates the resources (`infra/main.bicep`), prompts for the Anthropic key and writes it straight to Key Vault,
+`deploy` creates the resources (`infra/main.bicep`), optionally takes the Anthropic key and writes it straight to Key Vault (or set it later in the app),
 publishes the code with a remote build, and adds the app's URL as a sign-in redirect. Give colleagues access in
 Entra admin centre → Enterprise applications → *Zayed Prize AI Screening (prototype)* → Users and groups (pick a role).
 

@@ -495,8 +495,46 @@
         <p className="muted small">App roles: Prize.Admin (everything), Prize.Intake (submit, assign, see all), Prize.Reviewer (assigned applications only). ${cfg.authMode === 'demo' ? 'Demo mode: personas are built in.' : ''}</p><//></div>`;
   }
 
-  function Settings({ cfg }) {
-    return html`<div><${PageHead} title="Criteria and AI settings" intro="The framework the AI and reviewers use. Read-only here; change it in the API configuration."/>
+  function ApiKeyCard({ say }) {
+    const [st, setSt] = useState(null);
+    const [key, setKey] = useState('');
+    const [busy, setBusy] = useState(false);
+    const [err, setErr] = useState('');
+    const load = () => GET('settings/ai-key').then(setSt).catch((e) => setErr(e.message));
+    useEffect(() => { load(); }, []);
+    const save = async () => {
+      setBusy(true); setErr('');
+      try { await PUT('settings/ai-key', { key }); setKey(''); say('API key saved to Key Vault'); setTimeout(() => location.reload(), 800); }
+      catch (e) { setErr(e.message); }
+      setBusy(false);
+    };
+    const remove = async () => {
+      if (!confirm('Remove the Anthropic API key from Key Vault? Analyses will fall back to the offline simulation.')) return;
+      setBusy(true); setErr('');
+      try { await POST('settings/ai-key/remove'); say('API key removed'); setTimeout(() => location.reload(), 800); } catch (e) { setErr(e.message); }
+      setBusy(false);
+    };
+    if (!st) return html`<${Card} title="Anthropic API key"><p className="muted">${err || 'Loading…'}</p><//>`;
+    const src = { keyvault: 'Azure Key Vault', environment: 'Environment variable (local override)', none: 'Not set' }[st.source] || st.source;
+    return html`<${Card} title="Anthropic API key" sub="Stored only in Azure Key Vault. It is never shown again after you save it.">
+      <dl className="kv"><dt>Status</dt><dd>${st.configured ? html`<${Badge} tone="success">Set<//>` : html`<${Badge} tone="warning">Not set: analyses are simulated<//>`}</dd>
+        <dt>Source</dt><dd>${src}</dd>
+        ${st.last4 && html`<dt>Key</dt><dd>sk-ant-…${st.last4}</dd>`}
+        ${st.setBy && html`<dt>Set by</dt><dd>${st.setBy}${st.setAt ? ', ' + new Date(st.setAt).toLocaleString() : ''}</dd>`}
+        ${st.vault && html`<dt>Vault</dt><dd className="small">${st.vault}</dd>`}</dl>
+      ${st.error && html`<div className="callout bad">${st.error}. Check that you (locally, via az login) or the app (in Azure) has access to the vault.</div>`}
+      ${st.source === 'environment' && html`<p className="muted small">A key in the ANTHROPIC_API_KEY environment variable overrides Key Vault. Remove it from the environment to use the vault.</p>`}
+      ${st.canManage ? html`<div>
+        <${Field} label=${st.configured ? 'Replace the key' : 'Paste the key'} hint="The key is checked with Anthropic before it is saved."><input type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" value=${key} onInput=${(e) => setKey(e.target.value)}/><//>
+        ${err && html`<div className="callout bad">${err}</div>`}
+        <div className="row gap"><button className="btn primary" disabled=${busy || key.trim().length < 30} onClick=${save}>${busy ? 'Saving…' : 'Save to Key Vault'}</button>
+          ${st.source === 'keyvault' && html`<button className="btn" disabled=${busy} onClick=${remove}>Remove</button>`}</div></div>`
+        : html`<p className="muted small">No Key Vault is configured for this environment (KEY_VAULT_URL). Deploy the infrastructure, or set KEY_VAULT_URL for the local app.</p>`}<//>`;
+  }
+
+  function Settings({ cfg, isAdmin, say }) {
+    return html`<div><${PageHead} title="Criteria and AI settings" intro="The framework the AI and reviewers use, and the Claude API key."/>
+      ${isAdmin && html`<${ApiKeyCard} say=${say}/>`}
       <div className="grid2"><${Card} title="AI"><dl className="kv"><dt>Engine</dt><dd>${cfg.aiMode === 'anthropic' ? 'Claude API' : html`<${Badge} tone="warning">Offline simulation (no API key)<//>`}</dd><dt>Model</dt><dd>${cfg.model}</dd><dt>Effort</dt><dd>${cfg.effort}</dd>
           <dt>Token budget</dt><dd>${fmt(cfg.tokenBudget)} per application (up to ${fmt(cfg.maxOutputTokens)} output)</dd><dt>Prize award</dt><dd>USD ${fmt(cfg.prizeAmountUsd)}</dd></dl><//>
         <${Card} title="Human oversight"><ul className="ul"><li>The AI suggests; the assigned reviewer accepts, amends or rejects every finding.</li><li>The reviewer sets every final score and records the decision with a rationale.</li><li>Application text is treated as untrusted data; embedded instructions are reported as red flags.</li><li>Every action is written to the audit trail.</li></ul><//></div>
