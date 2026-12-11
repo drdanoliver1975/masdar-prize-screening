@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Signing in</title></head>
+<body>
+<p>Signing you in…</p>
+<!-- MSAL v5 redirect bridge: returns the Entra ID response to the main window. Keep this page free of other scripts. -->
+<script src="/vendor/msal-redirect-bridge.min.js"></script>
+<script>window.msalRedirectBridge.broadcastResponseToMainFrame().catch(function (e) { console.error(e); });</script>
+</body>
+</html>

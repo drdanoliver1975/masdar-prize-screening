@@ -1,0 +1,233 @@
+{
+ "sample_id": "SYN-05",
+ "sample_quality": "Good",
+ "organisation": {
+  "name": "Lingap Baybayin Foundation",
+  "type": "NPO",
+  "legal_form": "Non-stock, non-profit foundation",
+  "country": "Philippines",
+  "hq_city": "Puerto Princesa",
+  "founded_year": 2013,
+  "years_operating": 14,
+  "registration_number": "PH-SEC-CN201312874",
+  "employees": 48,
+  "website": "https://lingap-baybayin.example",
+  "previous_winner": false,
+  "stated_annual_revenue_usd": 820000,
+  "principals": [
+   "Maria Clara Reyes",
+   "Jose Dela Cruz"
+  ],
+  "contact": {
+   "name": "Maria Clara Reyes",
+   "title": "Executive Director",
+   "email": "mc.reyes@lingap-baybayin.example"
+  }
+ },
+ "category": "Climate Action",
+ "solution": {
+  "name": "Community blue-carbon guardians",
+  "tagline": "Fishing communities restore mangroves and coral reefs and earn from monitoring them",
+  "stage": "In market",
+  "trl": 8,
+  "markets": [
+   "Philippines (Palawan, Eastern Samar)"
+  ],
+  "customers_or_users": "Coastal fishing villages and municipal governments"
+ },
+ "headline": {
+  "beneficiaries_total": 96000,
+  "beneficiaries_description": "People in coastal villages benefiting from restored fisheries and storm protection"
+ },
+ "answers": [
+  {
+   "id": "I1",
+   "section": "Innovation",
+   "question": "Describe the problem and your solution. What is new about it?",
+   "answer": "Mangroves and reefs protect coasts from typhoons and feed fish stocks, but 40% of Palawan's mangroves were lost to fish ponds and cutting. We pay fishing families as 'guardians' to replant and monitor mangroves and reef nurseries. The innovation is a phone app that lets guardians record survival of every seedling with geotagged photos, creating data that buyers of verified blue-carbon credits and municipal governments pay for."
+  },
+  {
+   "id": "I2",
+   "section": "Innovation",
+   "question": "What is your unique value proposition compared with alternatives?",
+   "answer": "Many groups plant mangroves, but survival is often below 20% because planting is done once by volunteers. Our guardians are paid to keep seedlings alive for five years, and survival is above 70%. The monitoring data gives buyers confidence."
+  },
+  {
+   "id": "I3",
+   "section": "Innovation",
+   "question": "How have you proven technical and commercial viability?",
+   "answer": "Since 2016 we have restored 1,140 hectares of mangroves and 9 hectares of reef. Seedling survival after three years is 74% (A1). We earn from municipal contracts and the first sale of blue-carbon credits in 2025, but most of our income is still grants."
+  },
+  {
+   "id": "I4",
+   "section": "Innovation",
+   "question": "How has the market adopted your solution?",
+   "answer": "22 villages and 4 municipal governments work with us; 610 guardians are paid. One provincial government adopted our guardian model in its coastal plan."
+  },
+  {
+   "id": "M1",
+   "section": "Impact",
+   "question": "How has your solution already improved lives? Give measured results.",
+   "answer": "Fish catches in restored areas have risen about 30% according to guardians' logbooks. In Typhoon Odette-scale storms, villages behind restored mangroves reported less damage. 96,000 people live in the villages we work in."
+  },
+  {
+   "id": "M2",
+   "section": "Impact",
+   "question": "What environmental and economic impact has it delivered?",
+   "answer": "We estimate our mangroves store 410,000 tonnes of CO2e; 18,500 tonnes have been verified and sold as credits (A2). Guardians earned USD 1.1 million in total since 2016."
+  },
+  {
+   "id": "M3",
+   "section": "Impact",
+   "question": "How is your organisation resilient and well governed?",
+   "answer": "Our board has seven members including two community representatives. Accounts are audited every year (A3). Grants make up 71% of income, which we know is a risk."
+  },
+  {
+   "id": "M4",
+   "section": "Impact",
+   "question": "How will you use the Prize money?",
+   "answer": "USD 300,000 to extend the guardian programme to 10 villages in Eastern Samar, USD 150,000 for reef nurseries, USD 90,000 for a carbon-registry application for 600 more hectares and USD 60,000 for an independent fisheries study."
+  },
+  {
+   "id": "N1",
+   "section": "Inspiration",
+   "question": "How does your work reflect Sheikh Zayed's values of sustainability and human development?",
+   "answer": "Sheikh Zayed planted millions of mangroves along the UAE coast. Our guardians do the same and earn a living, showing that protecting nature and lifting people out of poverty go together."
+  },
+  {
+   "id": "N2",
+   "section": "Inspiration",
+   "question": "How does your work inspire others or get replicated elsewhere?",
+   "answer": "Three other foundations in Indonesia and Vietnam have visited and one now uses our app. Students from the state university do field placements with our guardians."
+  },
+  {
+   "id": "N3",
+   "section": "Inspiration",
+   "question": "How does your solution change behaviour in the wider community?",
+   "answer": "Fishers who used to cut mangroves for charcoal now protect them, and villages have created no-take zones voluntarily."
+  }
+ ],
+ "impact_metrics": [
+  {
+   "id": "IM1",
+   "metric": "People in partner coastal villages",
+   "value": 54000,
+   "unit": "people",
+   "period": "2025",
+   "evidence": "A1",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM2",
+   "metric": "People in villages covered by provincial plan",
+   "value": 22000,
+   "unit": "people",
+   "period": "2025",
+   "evidence": "",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM3",
+   "metric": "Mangroves restored",
+   "value": 1140,
+   "unit": "hectares",
+   "period": "2016-2025",
+   "evidence": "A1",
+   "kind": "environmental"
+  },
+  {
+   "id": "IM4",
+   "metric": "Seedling survival after three years",
+   "value": 74,
+   "unit": "%",
+   "period": "2025",
+   "evidence": "A1",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM5",
+   "metric": "Verified blue-carbon credits sold",
+   "value": 18500,
+   "unit": "tonnes CO2e",
+   "period": "2025",
+   "evidence": "A2",
+   "kind": "environmental"
+  },
+  {
+   "id": "IM6",
+   "metric": "Increase in fish catch",
+   "value": 30,
+   "unit": "%",
+   "period": "2025",
+   "evidence": "",
+   "kind": "outcome"
+  }
+ ],
+ "financials": [
+  {
+   "year": 2023,
+   "revenue_usd": 690000,
+   "net_income_usd": 21000,
+   "total_assets_usd": 940000,
+   "audited": true
+  },
+  {
+   "year": 2024,
+   "revenue_usd": 760000,
+   "net_income_usd": -15000,
+   "total_assets_usd": 980000,
+   "audited": true
+  },
+  {
+   "year": 2025,
+   "revenue_usd": 830000,
+   "net_income_usd": 34000,
+   "total_assets_usd": 1050000,
+   "audited": true
+  }
+ ],
+ "prize_plan": [
+  {
+   "item": "Guardian programme in 10 Eastern Samar villages",
+   "amount_usd": 300000
+  },
+  {
+   "item": "Reef nurseries",
+   "amount_usd": 150000
+  },
+  {
+   "item": "Carbon registry application for 600 hectares",
+   "amount_usd": 90000
+  },
+  {
+   "item": "Independent fisheries study",
+   "amount_usd": 60000
+  }
+ ],
+ "attachments": [
+  {
+   "id": "A1",
+   "filename": "Lingap_Restoration_Monitoring_2025.pdf",
+   "title": "Restoration monitoring report 2025 (reviewed by a state university)",
+   "text": "Monitoring report reviewed by a marine science institute of a state university. Restored mangrove area 1,140 ha (satellite imagery and field plots). Three-year seedling survival 74% across 220 plots. 22 villages; resident population 54,000 (municipal census data). Reef nurseries: 9 ha, 41% coral cover in 2025 versus 12% baseline."
+  },
+  {
+   "id": "A2",
+   "filename": "Blue_Carbon_Credit_Issuance_2025.pdf",
+   "title": "Blue carbon credit issuance statement",
+   "text": "Issuance statement from a carbon registry: 18,500 verified credits (tonnes CO2e) issued for the Lingap mangrove project, vintage 2016-2023, sold to two corporate buyers in 2025. Note: total stock figures (410,000 t) are project estimates, not verified."
+  },
+  {
+   "id": "A3",
+   "filename": "Lingap_Audited_Accounts_2023-2025.pdf",
+   "title": "Audited financial statements summary",
+   "text": "Audited by an accredited auditor. Income (USD): 2023 690,000; 2024 760,000; 2025 830,000. Surplus/(deficit): 21,000; (15,000); 34,000. Grants 71% of 2025 income, municipal contracts 17%, carbon sales 12%."
+  }
+ ],
+ "video_url": "https://vimeo.com/lingap-guardians",
+ "declarations": {
+  "english": true,
+  "accurate": true,
+  "consent_to_checks": true
+ }
+}

@@ -1,0 +1,21 @@
+# Secrets and local settings: never commit
+local.settings.json
+.env
+*.env
+web/config.js
+.localdata/
+deploy.parameters.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python_packages/
+
+# Tooling
+.vscode/
+.DS_Store
+node_modules/
+test-results/
+.pytest_cache/

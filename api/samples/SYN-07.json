@@ -1,0 +1,206 @@
+{
+ "sample_id": "SYN-07",
+ "sample_quality": "Good",
+ "organisation": {
+  "name": "Mama Kwanza Telehealth Ltd",
+  "type": "SME",
+  "legal_form": "Company limited by shares",
+  "country": "Uganda",
+  "hq_city": "Mbarara",
+  "founded_year": 2017,
+  "years_operating": 10,
+  "registration_number": "UG-URSB-80020001744210",
+  "employees": 97,
+  "website": "https://mamakwanza.example",
+  "previous_winner": false,
+  "stated_annual_revenue_usd": 960000,
+  "principals": [
+   "Grace Atuhaire",
+   "Dr Peter Ssali"
+  ],
+  "contact": {
+   "name": "Grace Atuhaire",
+   "title": "Co-founder and CEO",
+   "email": "grace@mamakwanza.example"
+  }
+ },
+ "category": "Health",
+ "solution": {
+  "name": "Mama Kwanza maternal telehealth",
+  "tagline": "Midwives on call by phone and community health workers with smart kits for every pregnancy",
+  "stage": "In market",
+  "trl": 9,
+  "markets": [
+   "Uganda",
+   "Rwanda"
+  ],
+  "customers_or_users": "Pregnant women and new mothers in rural districts; district health offices"
+ },
+ "headline": {
+  "beneficiaries_total": 168000,
+  "beneficiaries_description": "Women supported through pregnancy and the first six weeks after birth"
+ },
+ "answers": [
+  {
+   "id": "I1",
+   "section": "Innovation",
+   "question": "Describe the problem and your solution. What is new about it?",
+   "answer": "Most maternal deaths in rural Uganda follow delays in recognising danger signs and reaching care. Our community health workers carry a low-cost kit (blood pressure cuff, urine strips, pulse oximeter) linked to a phone app that triages each reading and connects to a midwife call centre around the clock. Women can also call a toll-free line. The new part is that the triage rules trigger transport vouchers automatically for high-risk women."
+  },
+  {
+   "id": "I2",
+   "section": "Innovation",
+   "question": "What is your unique value proposition compared with alternatives?",
+   "answer": "Many apps exist, but few connect a community health worker's readings to a live midwife and transport in one step. Ours works on basic phones by voice and SMS as well as smartphones."
+  },
+  {
+   "id": "I3",
+   "section": "Innovation",
+   "question": "How have you proven technical and commercial viability?",
+   "answer": "We have run since 2018 in 14 districts. A study with a regional referral hospital found that high-risk women were referred on average 9 hours earlier (A1). We are paid by district health offices and by a health insurer per enrolled woman; revenue was USD 0.96 million in 2025 (A2)."
+  },
+  {
+   "id": "I4",
+   "section": "Innovation",
+   "question": "How has the market adopted your solution?",
+   "answer": "168,000 women have enrolled since 2018. 1,450 community health workers use our kit. In 2024 we started in two districts of Rwanda."
+  },
+  {
+   "id": "M1",
+   "section": "Impact",
+   "question": "How has your solution already improved lives? Give measured results.",
+   "answer": "In our districts, facility deliveries rose from 61% to 82% among enrolled women. The referral study found earlier referral for pre-eclampsia. District records suggest maternal deaths fell by about a third in our districts, but this has not been independently evaluated."
+  },
+  {
+   "id": "M2",
+   "section": "Impact",
+   "question": "What environmental and economic impact has it delivered?",
+   "answer": "Each referral by voucher saves families an average of USD 22 in transport. Health workers earn an extra USD 35 a month in performance payments."
+  },
+  {
+   "id": "M3",
+   "section": "Impact",
+   "question": "How is your organisation resilient and well governed?",
+   "answer": "We have a board of six with two independent members and audited accounts for the last three years (A2). Our main risk is reliance on donor-funded district budgets."
+  },
+  {
+   "id": "M4",
+   "section": "Impact",
+   "question": "How will you use the Prize money?",
+   "answer": "USD 250,000 to expand to six more districts, USD 200,000 to fund transport vouchers, USD 150,000 for an independent evaluation of maternal outcomes."
+  },
+  {
+   "id": "N1",
+   "section": "Inspiration",
+   "question": "How does your work reflect Sheikh Zayed's values of sustainability and human development?",
+   "answer": "Sheikh Zayed placed the health of mothers and children at the heart of national development. We believe no woman should die giving life."
+  },
+  {
+   "id": "N2",
+   "section": "Inspiration",
+   "question": "How does your work inspire others or get replicated elsewhere?",
+   "answer": "Two district health offices in Rwanda copied our triage rules, and the Ministry of Health invited us to its digital health working group."
+  },
+  {
+   "id": "N3",
+   "section": "Inspiration",
+   "question": "How does your solution change behaviour in the wider community?",
+   "answer": "Families now plan for facility births and save for transport. Men attend antenatal visits more often in villages where our health workers run couples' sessions."
+  }
+ ],
+ "impact_metrics": [
+  {
+   "id": "IM1",
+   "metric": "Women enrolled since 2018",
+   "value": 168000,
+   "unit": "people",
+   "period": "2018-2025",
+   "evidence": "A2",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM2",
+   "metric": "Facility deliveries among enrolled women",
+   "value": 82,
+   "unit": "% (from 61%)",
+   "period": "2025",
+   "evidence": "",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM3",
+   "metric": "Earlier referral of high-risk women",
+   "value": 9,
+   "unit": "hours",
+   "period": "2024",
+   "evidence": "A1",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM4",
+   "metric": "Community health workers using the kit",
+   "value": 1450,
+   "unit": "people",
+   "period": "2025",
+   "evidence": "A2",
+   "kind": "outcome"
+  }
+ ],
+ "financials": [
+  {
+   "year": 2023,
+   "revenue_usd": 640000,
+   "net_income_usd": 18000,
+   "total_assets_usd": 520000,
+   "audited": true
+  },
+  {
+   "year": 2024,
+   "revenue_usd": 790000,
+   "net_income_usd": 31000,
+   "total_assets_usd": 610000,
+   "audited": true
+  },
+  {
+   "year": 2025,
+   "revenue_usd": 960000,
+   "net_income_usd": 44000,
+   "total_assets_usd": 720000,
+   "audited": true
+  }
+ ],
+ "prize_plan": [
+  {
+   "item": "Expansion to six districts",
+   "amount_usd": 250000
+  },
+  {
+   "item": "Transport vouchers",
+   "amount_usd": 200000
+  },
+  {
+   "item": "Independent maternal outcomes evaluation",
+   "amount_usd": 150000
+  }
+ ],
+ "attachments": [
+  {
+   "id": "A1",
+   "filename": "Referral_Hospital_Study_2024.pdf",
+   "title": "Regional referral hospital study on referral timing (2024)",
+   "text": "Retrospective review of 640 high-risk pregnancies at a regional referral hospital, 2022-2024. Women referred through Mama Kwanza arrived a median of 9 hours earlier after first danger sign than other referrals. Study not designed to measure mortality."
+  },
+  {
+   "id": "A2",
+   "filename": "MamaKwanza_Annual_Report_and_Accounts_2025.pdf",
+   "title": "Annual report and audited accounts 2025",
+   "text": "Audited accounts (unqualified): revenue USD 640,000 (2023), 790,000 (2024), 960,000 (2025); net income 18,000; 31,000; 44,000. Enrolment register: 168,000 women since 2018. Health workers trained and active: 1,450. Revenue by source 2025: district health offices 62%, health insurer 24%, grants 14%."
+  }
+ ],
+ "video_url": "https://www.youtube.com/watch?v=mamakwanza",
+ "declarations": {
+  "english": true,
+  "accurate": true,
+  "consent_to_checks": true
+ }
+}

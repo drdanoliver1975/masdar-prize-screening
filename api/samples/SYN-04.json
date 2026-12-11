@@ -1,0 +1,220 @@
+{
+ "sample_id": "SYN-04",
+ "sample_quality": "Good",
+ "organisation": {
+  "name": "Sanjeevani Mobile Diagnostics Pvt Ltd",
+  "type": "SME",
+  "legal_form": "Private limited company",
+  "country": "India",
+  "hq_city": "Bhubaneswar",
+  "founded_year": 2018,
+  "years_operating": 9,
+  "registration_number": "IN-CIN-U85100OR2018PTC029114",
+  "employees": 186,
+  "website": "https://sanjeevani-diagnostics.example",
+  "previous_winner": false,
+  "stated_annual_revenue_usd": 2400000,
+  "principals": [
+   "Dr Ananya Mishra",
+   "Rohit Patnaik"
+  ],
+  "contact": {
+   "name": "Dr Ananya Mishra",
+   "title": "Founder and CEO",
+   "email": "ananya@sanjeevani-diagnostics.example"
+  }
+ },
+ "category": "Health",
+ "solution": {
+  "name": "Sanjeevani screening vans",
+  "tagline": "Solar-powered vans with AI-read chest X-rays for tuberculosis screening in remote districts",
+  "stage": "In market",
+  "trl": 8,
+  "markets": [
+   "India (Odisha, Jharkhand)"
+  ],
+  "customers_or_users": "District health departments; patients in tribal and rural blocks"
+ },
+ "headline": {
+  "beneficiaries_total": 410000,
+  "beneficiaries_description": "People screened for tuberculosis since 2020"
+ },
+ "answers": [
+  {
+   "id": "I1",
+   "section": "Innovation",
+   "question": "Describe the problem and your solution. What is new about it?",
+   "answer": "Tuberculosis is still India's deadliest infectious disease, and many cases in tribal districts are never diagnosed because the nearest X-ray machine is hours away. Our vans carry a portable digital X-ray unit powered by rooftop solar panels and batteries, and an AI model reads each image in under a minute and flags presumptive TB. Flagged patients give a sputum sample on the spot, which goes to a molecular test the same day. The new part is doing screening, triage and sample transport in one visit, without grid power."
+  },
+  {
+   "id": "I2",
+   "section": "Innovation",
+   "question": "What is your unique value proposition compared with alternatives?",
+   "answer": "Government mobile units exist but run on diesel generators and need a radiologist to read images days later. We give results in minutes, run on solar power and reach villages without roads suitable for large trucks. Our AI reader is a licensed commercial model validated for Indian populations; our own software manages patient follow-up."
+  },
+  {
+   "id": "I3",
+   "section": "Innovation",
+   "question": "How have you proven technical and commercial viability?",
+   "answer": "We operate 14 vans. In a 2024 district study with the state TB cell, our AI triage had 93% sensitivity against molecular testing (A1). We are paid per person screened under contracts with two state governments, and revenue grew from USD 1.1 million in 2023 to USD 2.1 million in 2025 (A3). We were loss-making in 2023 and broke even in 2024."
+  },
+  {
+   "id": "I4",
+   "section": "Innovation",
+   "question": "How has the market adopted your solution?",
+   "answer": "Two state governments contract us, covering 11 districts. Since 2020 we have screened 410,000 people. Demand exceeds our capacity: three more districts have asked for vans."
+  },
+  {
+   "id": "M1",
+   "section": "Impact",
+   "question": "How has your solution already improved lives? Give measured results.",
+   "answer": "We have screened 410,000 people and found 6,850 people with TB who started treatment, about one in four of the cases notified in our blocks in 2025 (A1). Diagnosis now takes one day instead of an average of 23. We estimate this has prevented around 20,000 further infections, based on published transmission rates; we have not measured this directly."
+  },
+  {
+   "id": "M2",
+   "section": "Impact",
+   "question": "What environmental and economic impact has it delivered?",
+   "answer": "Each van replaces a diesel generator and avoids about 9 tonnes of CO2 a year. Patients save an average of USD 18 in travel and lost wages per screening, according to our patient feedback forms."
+  },
+  {
+   "id": "M3",
+   "section": "Impact",
+   "question": "How is your organisation resilient and well governed?",
+   "answer": "We have a board of five including one independent director. Our 2024 and 2025 accounts are audited; 2023 figures are management accounts because we changed auditors (A3). Our income depends on two government contracts, which is a risk we are addressing by bidding in a third state."
+  },
+  {
+   "id": "M4",
+   "section": "Impact",
+   "question": "How will you use the Prize money?",
+   "answer": "Four new vans (USD 360,000), a follow-up call centre to keep patients on treatment (USD 140,000) and a study of treatment completion (USD 100,000)."
+  },
+  {
+   "id": "N1",
+   "section": "Inspiration",
+   "question": "How does your work reflect Sheikh Zayed's values of sustainability and human development?",
+   "answer": "Sheikh Zayed cared for the health of every person regardless of where they lived. We take care to the people the health system finds hardest to reach, and we train young women from tribal communities as van technicians."
+  },
+  {
+   "id": "N2",
+   "section": "Inspiration",
+   "question": "How does your work inspire others or get replicated elsewhere?",
+   "answer": "Our van design and screening protocol have been shared with the national TB programme, and one state has asked to use our protocol in its own mobile units."
+  },
+  {
+   "id": "N3",
+   "section": "Inspiration",
+   "question": "How does your solution change behaviour in the wider community?",
+   "answer": "Village health workers now organise screening days and bring people with a cough to the van. Stigma is falling: in follow-up interviews people say they are more willing to be tested because results are quick and private."
+  }
+ ],
+ "impact_metrics": [
+  {
+   "id": "IM1",
+   "metric": "People screened for TB",
+   "value": 410000,
+   "unit": "people",
+   "period": "2020-2025",
+   "evidence": "A2",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM2",
+   "metric": "People diagnosed and started on treatment",
+   "value": 6850,
+   "unit": "people",
+   "period": "2020-2025",
+   "evidence": "A1",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM3",
+   "metric": "AI triage sensitivity versus molecular test",
+   "value": 93,
+   "unit": "%",
+   "period": "2024",
+   "evidence": "A1",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM4",
+   "metric": "Infections prevented (modelled)",
+   "value": 20000,
+   "unit": "people",
+   "period": "2020-2025",
+   "evidence": "",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM5",
+   "metric": "Patient savings per screening",
+   "value": 18,
+   "unit": "USD",
+   "period": "2025",
+   "evidence": "",
+   "kind": "outcome"
+  }
+ ],
+ "financials": [
+  {
+   "year": 2023,
+   "revenue_usd": 1100000,
+   "net_income_usd": -180000,
+   "total_assets_usd": 1900000,
+   "audited": false
+  },
+  {
+   "year": 2024,
+   "revenue_usd": 1600000,
+   "net_income_usd": 12000,
+   "total_assets_usd": 2300000,
+   "audited": true
+  },
+  {
+   "year": 2025,
+   "revenue_usd": 2100000,
+   "net_income_usd": 95000,
+   "total_assets_usd": 2800000,
+   "audited": true
+  }
+ ],
+ "prize_plan": [
+  {
+   "item": "Four new screening vans",
+   "amount_usd": 360000
+  },
+  {
+   "item": "Treatment follow-up call centre",
+   "amount_usd": 140000
+  },
+  {
+   "item": "Treatment completion study",
+   "amount_usd": 100000
+  }
+ ],
+ "attachments": [
+  {
+   "id": "A1",
+   "filename": "State_TB_Cell_Evaluation_2024.pdf",
+   "title": "State TB cell district evaluation, 2024",
+   "text": "State TB Cell, Department of Health. Evaluation of Sanjeevani mobile screening in three districts, January to December 2024. 1,912 people tested with both AI triage and molecular test: AI sensitivity 93%, specificity 74%. Cumulative people diagnosed through van screening and started on treatment, 2020 to 2025 (programme data): 6,850. Median time from screening to treatment start: 1 day (van) versus 23 days (facility pathway)."
+  },
+  {
+   "id": "A2",
+   "filename": "Sanjeevani_Screening_Register_Summary.pdf",
+   "title": "Screening register summary 2020-2025",
+   "text": "Internal summary of the screening register, prepared by Sanjeevani. People screened by year: 2020 21,000; 2021 48,000; 2022 66,000; 2023 79,000; 2024 92,000; 2025 104,000. Total 410,000. Not externally audited."
+  },
+  {
+   "id": "A3",
+   "filename": "Sanjeevani_Financial_Statements.pdf",
+   "title": "Financial statements 2023-2025",
+   "text": "2023 (management accounts, unaudited): revenue USD 1,100,000; net loss 180,000. 2024 (audited): revenue 1,600,000; net income 12,000. 2025 (audited): revenue 2,100,000; net income 95,000; total assets 2,800,000. Two government contracts provide 96% of 2025 revenue."
+  }
+ ],
+ "video_url": "https://www.youtube.com/watch?v=sanjeevani-vans",
+ "declarations": {
+  "english": true,
+  "accurate": true,
+  "consent_to_checks": true
+ }
+}

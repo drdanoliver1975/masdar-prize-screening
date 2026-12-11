@@ -1,0 +1,232 @@
+{
+ "sample_id": "SYN-02",
+ "sample_quality": "Exceptional",
+ "organisation": {
+  "name": "Teranga Cold Chain Association",
+  "type": "NPO",
+  "legal_form": "Registered association",
+  "country": "Senegal",
+  "hq_city": "Thiès",
+  "founded_year": 2015,
+  "years_operating": 12,
+  "registration_number": "SN-ASSOC-2015-00731",
+  "employees": 64,
+  "website": "https://teranga-coldchain.example",
+  "previous_winner": false,
+  "stated_annual_revenue_usd": 1480000,
+  "principals": [
+   "Aminata Diallo",
+   "Ibrahima Sarr"
+  ],
+  "contact": {
+   "name": "Aminata Diallo",
+   "title": "Executive Director",
+   "email": "a.diallo@teranga-coldchain.example"
+  }
+ },
+ "category": "Food",
+ "solution": {
+  "name": "Farmer-owned solar cold rooms",
+  "tagline": "Cooperative-owned solar cold storage that cuts post-harvest loss for smallholders",
+  "stage": "In market",
+  "trl": 9,
+  "markets": [
+   "Senegal",
+   "The Gambia",
+   "Mali"
+  ],
+  "customers_or_users": "Smallholder vegetable and fruit farmers organised in 210 cooperatives"
+ },
+ "headline": {
+  "beneficiaries_total": 51500,
+  "beneficiaries_description": "Smallholder farmers who store produce in Teranga cold rooms (2025)"
+ },
+ "answers": [
+  {
+   "id": "I1",
+   "section": "Innovation",
+   "question": "Describe the problem and your solution. What is new about it?",
+   "answer": "Smallholder farmers in the Niayes and Casamance regions lose 30 to 45% of their tomatoes, onions and mangoes after harvest because they have no cold storage and must sell at harvest-time prices. Teranga installs 20-tonne solar-powered cold rooms that are owned by farmer cooperatives. The innovation is in the model as much as the technology: a pay-as-you-store crate system using mobile money, a thermal battery made from locally sourced phase-change material that keeps produce cool for 30 hours without sun, and a market-price service that tells members when to sell. Ownership transfers to the cooperative after five years of storage fees."
+  },
+  {
+   "id": "I2",
+   "section": "Innovation",
+   "question": "What is your unique value proposition compared with alternatives?",
+   "answer": "Diesel cold stores cost three times more to run and are owned by traders, not farmers. Evaporative coolers are cheap but only reduce temperature by 6 to 8 degrees. Our cold rooms hold 4 to 8 degrees Celsius with no fuel, and the cooperative keeps the margin. No other provider in the Sahel combines farmer ownership, solar thermal storage and price information."
+  },
+  {
+   "id": "I3",
+   "section": "Innovation",
+   "question": "How have you proven technical and commercial viability?",
+   "answer": "We have operated cold rooms since 2017. 186 units are running, with an average 97.8% uptime in 2025 (A2). The Institut Sénégalais de Recherches Agricoles measured post-harvest losses at 24 sites over two seasons (A1). Storage fees cover operating costs at 91% of sites; our association's income comes from fees, equipment leasing and grants, and our accounts are audited every year (A4)."
+  },
+  {
+   "id": "I4",
+   "section": "Innovation",
+   "question": "How has the market adopted your solution?",
+   "answer": "210 cooperatives have joined since 2017, and 64 more are on the waiting list. 51,500 farmers stored produce in 2025, against 18,200 in 2021. Utilisation averages 78% across the year. In 2024 the Gambian Department of Agriculture invited us to replicate the model, and 21 units now operate there under a local partner."
+  },
+  {
+   "id": "M1",
+   "section": "Impact",
+   "question": "How has your solution already improved lives? Give measured results.",
+   "answer": "For the 51,500 farmers who used the cold rooms in 2025, post-harvest losses on stored crops fell from 38% to 9% (A1). Because they can wait for better prices, members earned on average 31% more per tonne sold than non-members in the same markets. 58% of members are women, who mostly grow and trade vegetables. School attendance of members' children improved in a household survey (A3)."
+  },
+  {
+   "id": "M2",
+   "section": "Impact",
+   "question": "What environmental and economic impact has it delivered?",
+   "answer": "Food: an estimated 23,700 tonnes of produce were saved from spoilage in 2025 (A1). Environment: the cold rooms run on solar power with no diesel or HFC refrigerants (we use propane-based units), avoiding about 9,800 tonnes of CO2e a year compared with diesel cold stores (A3). Economic: additional farmer income of USD 6.4 million in 2025 from reduced loss and better prices."
+  },
+  {
+   "id": "M3",
+   "section": "Impact",
+   "question": "How is your organisation resilient and well governed?",
+   "answer": "Teranga is a registered association with a board of nine, including three elected farmer representatives. Our accounts are audited annually by a regional audit firm (A4). We keep reserves equal to five months of costs. Funding is diversified: storage fees and leasing 58%, foundation grants 34%, government contracts 8%. Each cooperative elects a cold-room committee and publishes its fee income at a general meeting."
+  },
+  {
+   "id": "M4",
+   "section": "Impact",
+   "question": "How will you use the Prize money?",
+   "answer": "USD 400,000 will fund 20 new cold rooms in Casamance; USD 100,000 will train 60 cooperative cold-room committees in finance and maintenance; USD 60,000 will extend the price-information service to Mali; USD 40,000 will fund an independent evaluation of the Gambian sites."
+  },
+  {
+   "id": "N1",
+   "section": "Inspiration",
+   "question": "How does your work reflect Sheikh Zayed's values of sustainability and human development?",
+   "answer": "Sheikh Zayed devoted his life to greening the desert and feeding his people. Teranga carries the same conviction: that land and the people who farm it deserve dignity and a fair return. We use the sun, waste less food and put ownership into farmers' hands, so that the next generation sees a future in farming."
+  },
+  {
+   "id": "N2",
+   "section": "Inspiration",
+   "question": "How does your work inspire others or get replicated elsewhere?",
+   "answer": "The cold-room design and cooperative statutes are published openly. Two NGOs in Burkina Faso and Mauritania have built 14 units from our designs. The Senegalese Ministry of Agriculture invited us to present the model at its 2025 national food security forum."
+  },
+  {
+   "id": "N3",
+   "section": "Inspiration",
+   "question": "How does your solution change behaviour in the wider community?",
+   "answer": "Farmers now harvest at the right time instead of rushing to sell, and cooperatives manage shared assets with published accounts. Women's groups that once sold at a loss now negotiate with wholesalers as a bloc. Young people are returning to vegetable farming in villages with cold rooms (A3)."
+  }
+ ],
+ "impact_metrics": [
+  {
+   "id": "IM1",
+   "metric": "Farmers storing produce",
+   "value": 51500,
+   "unit": "people",
+   "period": "2025",
+   "evidence": "A2",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM2",
+   "metric": "Post-harvest loss on stored crops",
+   "value": 9,
+   "unit": "% (from 38%)",
+   "period": "2024-2025 seasons",
+   "evidence": "A1",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM3",
+   "metric": "Produce saved from spoilage",
+   "value": 23700,
+   "unit": "tonnes",
+   "period": "2025",
+   "evidence": "A1",
+   "kind": "environmental"
+  },
+  {
+   "id": "IM4",
+   "metric": "Additional income per tonne for members",
+   "value": 31,
+   "unit": "%",
+   "period": "2025",
+   "evidence": "A3",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM5",
+   "metric": "CO2e avoided versus diesel cold storage",
+   "value": 9800,
+   "unit": "tonnes a year",
+   "period": "2025",
+   "evidence": "A3",
+   "kind": "environmental"
+  }
+ ],
+ "financials": [
+  {
+   "year": 2023,
+   "revenue_usd": 1120000,
+   "net_income_usd": 64000,
+   "total_assets_usd": 2210000,
+   "audited": true
+  },
+  {
+   "year": 2024,
+   "revenue_usd": 1310000,
+   "net_income_usd": 88000,
+   "total_assets_usd": 2540000,
+   "audited": true
+  },
+  {
+   "year": 2025,
+   "revenue_usd": 1490000,
+   "net_income_usd": 102000,
+   "total_assets_usd": 2890000,
+   "audited": true
+  }
+ ],
+ "prize_plan": [
+  {
+   "item": "20 solar cold rooms in Casamance",
+   "amount_usd": 400000
+  },
+  {
+   "item": "Training for 60 cooperative committees",
+   "amount_usd": 100000
+  },
+  {
+   "item": "Price-information service in Mali",
+   "amount_usd": 60000
+  },
+  {
+   "item": "Independent evaluation of Gambian sites",
+   "amount_usd": 40000
+  }
+ ],
+ "attachments": [
+  {
+   "id": "A1",
+   "filename": "ISRA_PostHarvest_Study_2025.pdf",
+   "title": "ISRA post-harvest loss study, two seasons (2024-2025)",
+   "text": "Institut Sénégalais de Recherches Agricoles, Centre pour le Développement de l'Horticulture. Study of post-harvest losses at 24 Teranga cold-room sites and 24 comparison villages, dry seasons 2024 and 2025.\nAverage physical loss on tomatoes, onions and mangoes: 38% in comparison villages; 9% for produce stored in Teranga cold rooms.\nExtrapolation to all 186 operating units, using fee-recorded storage volumes for 2025 (81,700 tonnes stored): 23,700 tonnes saved from spoilage.\nCold-room temperatures logged hourly: 4 to 8 °C for 97% of hours.\nMethod note: losses measured by weighing at intake and at sale for a random 10% of crates."
+  },
+  {
+   "id": "A2",
+   "filename": "Teranga_Annual_Operations_2025.pdf",
+   "title": "Annual operations data 2025, reviewed by the auditor",
+   "text": "Units in operation: 186 (165 Senegal, 21 The Gambia). Uptime 97.8%. Cooperatives: 210. Farmers who stored produce at least once in 2025: 51,500 (from crate registration and mobile-money records; 58% women). Utilisation: 78% average. Agreed-upon procedures performed by the statutory auditor on the farmer register and fee records; no exceptions reported."
+  },
+  {
+   "id": "A3",
+   "filename": "Teranga_Household_Survey_and_Carbon_Note.pdf",
+   "title": "Household income survey 2025 and carbon note",
+   "text": "Household survey of 1,400 member and 1,400 non-member households by an independent survey firm, March 2025. Average price per tonne realised by members 31% higher than non-members in the same markets. Children's school attendance 6 percentage points higher among members. Younger farmers (under 30) make up 22% of new members in 2025, against 9% in 2021.\nCarbon note: comparison with diesel-powered cold storage of the same capacity; 9,800 tonnes CO2e a year avoided; calculation reviewed by a university energy lab."
+  },
+  {
+   "id": "A4",
+   "filename": "Teranga_Audited_Accounts_2023-2025.pdf",
+   "title": "Audited accounts summary 2023-2025",
+   "text": "Teranga Cold Chain Association. Audited by a regional audit firm, unqualified opinions. Income (USD): 2023 1,120,000; 2024 1,310,000; 2025 1,490,000. Surplus: 64,000; 88,000; 102,000. Total assets: 2,210,000; 2,540,000; 2,890,000. Unrestricted reserves at end 2025: 5.2 months of expenditure. Income mix 2025: storage fees and leasing 58%, grants 34%, government 8%."
+  }
+ ],
+ "video_url": "https://vimeo.com/teranga-cold-rooms",
+ "declarations": {
+  "english": true,
+  "accurate": true,
+  "consent_to_checks": true
+ }
+}

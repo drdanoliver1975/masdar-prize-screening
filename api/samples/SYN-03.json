@@ -1,0 +1,227 @@
+{
+ "sample_id": "SYN-03",
+ "sample_quality": "Exceptional",
+ "organisation": {
+  "name": "Alokito Microgrids Ltd",
+  "type": "SME",
+  "legal_form": "Private limited company",
+  "country": "Bangladesh",
+  "hq_city": "Rajshahi",
+  "founded_year": 2014,
+  "years_operating": 13,
+  "registration_number": "BD-RJSC-C-118842",
+  "employees": 211,
+  "website": "https://alokito-microgrids.example",
+  "previous_winner": false,
+  "stated_annual_revenue_usd": 6900000,
+  "principals": [
+   "Farhana Rahman",
+   "Tanvir Ahmed"
+  ],
+  "contact": {
+   "name": "Farhana Rahman",
+   "title": "Managing Director",
+   "email": "farhana@alokito-microgrids.example"
+  }
+ },
+ "category": "Energy",
+ "solution": {
+  "name": "Alokito smart solar microgrids",
+  "tagline": "Pay-as-you-go solar microgrids that power homes, irrigation pumps and small businesses",
+  "stage": "In market",
+  "trl": 9,
+  "markets": [
+   "Bangladesh",
+   "Nepal"
+  ],
+  "customers_or_users": "Off-grid and weak-grid households, farmers and micro-enterprises"
+ },
+ "headline": {
+  "beneficiaries_total": 640000,
+  "beneficiaries_description": "People in households connected to Alokito microgrids (Dec 2025)"
+ },
+ "answers": [
+  {
+   "id": "I1",
+   "section": "Innovation",
+   "question": "Describe the problem and your solution. What is new about it?",
+   "answer": "Millions of people in river-island (char) and hill communities in Bangladesh have no reliable grid power, and farmers pay for diesel irrigation pumps at volatile prices. Alokito builds 30 to 250 kW solar microgrids with batteries, smart meters and a demand-management platform that schedules irrigation pumps to absorb midday solar surplus. Customers pay per kWh by mobile money. The new part is our dispatch software, which raises solar utilisation from a typical 55% to 86% by shifting productive loads, cutting the cost of each kWh by a third."
+  },
+  {
+   "id": "I2",
+   "section": "Innovation",
+   "question": "What is your unique value proposition compared with alternatives?",
+   "answer": "Solar home systems power lights and phones but not pumps or mills. Diesel mini-grids cost USD 0.45 per kWh. Our tariff is USD 0.21 per kWh, with 24-hour supply, and we serve productive uses that create income. Our dispatch software is our own and has been licensed to two utilities."
+  },
+  {
+   "id": "I3",
+   "section": "Innovation",
+   "question": "How have you proven technical and commercial viability?",
+   "answer": "We operate 168 microgrids, the first since 2015, with 99.3% availability in 2025 (A2). The national infrastructure finance company that refinances off-grid projects has audited our technical performance (A2). Revenue grew from USD 4.1 million in 2023 to USD 6.6 million in 2025, with positive net income each year, audited by an international firm (A4)."
+  },
+  {
+   "id": "I4",
+   "section": "Innovation",
+   "question": "How has the market adopted your solution?",
+   "answer": "128,000 household and business connections are active. Connections grew 38% a year since 2021. 4,900 irrigation pumps run on our grids. In 2025 a state electricity company in Nepal licensed our dispatch platform for 12 hill microgrids."
+  },
+  {
+   "id": "M1",
+   "section": "Impact",
+   "question": "How has your solution already improved lives? Give measured results.",
+   "answer": "640,000 people live in connected households (Dec 2025). An independent survey found children study 1.8 hours more per evening, and 63% of micro-enterprises reported higher income (A3). Farmers using solar irrigation cut pumping costs by 52% and added a third rice crop on 11,000 hectares (A3)."
+  },
+  {
+   "id": "M2",
+   "section": "Impact",
+   "question": "What environmental and economic impact has it delivered?",
+   "answer": "Our grids displaced diesel and kerosene and avoided 74,200 tonnes CO2e in 2025, verified under an international carbon standard (A1). Battery packs are returned to the manufacturer for recycling under contract. Economic: USD 9.8 million in annual savings for customers compared with diesel and kerosene, and 2,300 new micro-enterprises."
+  },
+  {
+   "id": "M3",
+   "section": "Impact",
+   "question": "How is your organisation resilient and well governed?",
+   "answer": "We have a board of eight with two independent directors and an audit committee. Accounts are audited by an international firm (A4). Our grids are built on raised platforms to survive monsoon flooding, and none were lost in the 2024 floods. Revenue comes from 128,000 customers and grid-hardware sales to two utilities."
+  },
+  {
+   "id": "M4",
+   "section": "Impact",
+   "question": "How will you use the Prize money?",
+   "answer": "USD 350,000 for six new microgrids on river islands in Kurigram; USD 150,000 for an open-source release of our dispatch software with documentation; USD 100,000 for a women's electrician apprenticeship for 120 trainees."
+  },
+  {
+   "id": "N1",
+   "section": "Inspiration",
+   "question": "How does your work reflect Sheikh Zayed's values of sustainability and human development?",
+   "answer": "Sheikh Zayed showed that clean energy and human development go together. Alokito brings clean power to communities that the grid passed by, and with it light to study, power to farm and work to earn. We hire and train local technicians, so the knowledge stays in the community."
+  },
+  {
+   "id": "N2",
+   "section": "Inspiration",
+   "question": "How does your work inspire others or get replicated elsewhere?",
+   "answer": "Our dispatch platform has been licensed in Nepal, and the national rural electrification board cites our flood-resilient design in its 2025 mini-grid guidelines (A2). We host visits from utilities and developers each quarter."
+  },
+  {
+   "id": "N3",
+   "section": "Inspiration",
+   "question": "How does your solution change behaviour in the wider community?",
+   "answer": "Farmers who once waited for diesel now schedule irrigation by text message when the sun is strongest. Women run 41% of the new micro-enterprises on our grids. Communities form grid user committees that resolve disputes and set evening-use priorities for schools and clinics."
+  }
+ ],
+ "impact_metrics": [
+  {
+   "id": "IM1",
+   "metric": "People in connected households",
+   "value": 640000,
+   "unit": "people",
+   "period": "Dec 2025",
+   "evidence": "A2",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM2",
+   "metric": "CO2e avoided",
+   "value": 74200,
+   "unit": "tonnes",
+   "period": "2025",
+   "evidence": "A1",
+   "kind": "environmental"
+  },
+  {
+   "id": "IM3",
+   "metric": "Reduction in pumping cost for farmers",
+   "value": 52,
+   "unit": "%",
+   "period": "2025",
+   "evidence": "A3",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM4",
+   "metric": "Solar utilisation with dispatch software",
+   "value": 86,
+   "unit": "%",
+   "period": "2025",
+   "evidence": "A2",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM5",
+   "metric": "New micro-enterprises",
+   "value": 2300,
+   "unit": "businesses",
+   "period": "2021-2025",
+   "evidence": "A3",
+   "kind": "outcome"
+  }
+ ],
+ "financials": [
+  {
+   "year": 2023,
+   "revenue_usd": 4100000,
+   "net_income_usd": 210000,
+   "total_assets_usd": 11800000,
+   "audited": true
+  },
+  {
+   "year": 2024,
+   "revenue_usd": 5300000,
+   "net_income_usd": 340000,
+   "total_assets_usd": 14200000,
+   "audited": true
+  },
+  {
+   "year": 2025,
+   "revenue_usd": 6600000,
+   "net_income_usd": 520000,
+   "total_assets_usd": 16900000,
+   "audited": true
+  }
+ ],
+ "prize_plan": [
+  {
+   "item": "Six river-island microgrids",
+   "amount_usd": 350000
+  },
+  {
+   "item": "Open-source release of dispatch software",
+   "amount_usd": 150000
+  },
+  {
+   "item": "Women's electrician apprenticeship (120)",
+   "amount_usd": 100000
+  }
+ ],
+ "attachments": [
+  {
+   "id": "A1",
+   "filename": "Alokito_Carbon_Verification_2025.pdf",
+   "title": "Carbon verification report 2025",
+   "text": "Verification by an accredited body under an international carbon standard. Project: Alokito solar microgrids, Bangladesh. Monitoring period 2025. Verified emission reductions: 74,200 tonnes CO2e. Baseline: diesel generation and kerosene lighting. Site visits to 14 microgrids; meter data reconciled to billing."
+  },
+  {
+   "id": "A2",
+   "filename": "Alokito_Technical_Audit_2025.pdf",
+   "title": "Technical performance audit by the refinancing institution",
+   "text": "Technical audit commissioned by the national infrastructure finance company. 168 microgrids in operation; availability 99.3%; solar utilisation 86% (dispatch-managed) versus 57% at four comparison grids without it. Active connections 128,000; average household size 5.0; people in connected households 640,000. No grid lost to the 2024 floods; all generation equipment on platforms above the 1-in-50-year flood level. The rural electrification board's 2025 mini-grid guidelines cite the Alokito platform design."
+  },
+  {
+   "id": "A3",
+   "filename": "Alokito_Socioeconomic_Survey_2025.pdf",
+   "title": "Independent socio-economic survey 2025",
+   "text": "Survey of 2,000 connected and 1,000 unconnected households by a university economics department. Children in connected households study 1.8 hours more each evening. 63% of micro-enterprises report higher income since connection. Farmers using grid-powered irrigation pay 52% less per hectare than with diesel; 11,000 hectares added a third rice crop. 2,300 micro-enterprises started since 2021, 41% owned by women."
+  },
+  {
+   "id": "A4",
+   "filename": "Alokito_Audited_Financials_2023-2025.pdf",
+   "title": "Audited financial statements summary 2023-2025",
+   "text": "Unqualified opinions by an international audit firm. Revenue (USD): 2023 4,100,000; 2024 5,300,000; 2025 6,600,000. Net income: 210,000; 340,000; 520,000. Total assets: 11,800,000; 14,200,000; 16,900,000. Long-term concessional debt from the refinancing institution: 6,200,000 at end 2025, covenants met."
+  }
+ ],
+ "video_url": "https://www.youtube.com/watch?v=alokito-grids",
+ "declarations": {
+  "english": true,
+  "accurate": true,
+  "consent_to_checks": true
+ }
+}

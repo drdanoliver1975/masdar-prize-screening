@@ -1,0 +1,215 @@
+{
+ "sample_id": "SYN-06",
+ "sample_quality": "Good",
+ "organisation": {
+  "name": "Carvão Vivo Agritech Ltda",
+  "type": "SME",
+  "legal_form": "Limited company",
+  "country": "Brazil",
+  "hq_city": "Petrolina",
+  "founded_year": 2019,
+  "years_operating": 8,
+  "registration_number": "BR-CNPJ-34.118.552/0001-07",
+  "employees": 58,
+  "website": "https://carvaovivo.example",
+  "previous_winner": false,
+  "stated_annual_revenue_usd": 1350000,
+  "principals": [
+   "Luana Ferreira",
+   "Paulo Nascimento"
+  ],
+  "contact": {
+   "name": "Luana Ferreira",
+   "title": "CEO",
+   "email": "luana@carvaovivo.example"
+  }
+ },
+ "category": "Food",
+ "solution": {
+  "name": "Mobile biochar kilns for semi-arid farms",
+  "tagline": "Turning crop residue into biochar that holds water in degraded soils",
+  "stage": "In market",
+  "trl": 7,
+  "markets": [
+   "Brazil (Pernambuco, Bahia)"
+  ],
+  "customers_or_users": "Smallholder and medium fruit farms in the São Francisco valley"
+ },
+ "headline": {
+  "beneficiaries_total": 7400,
+  "beneficiaries_description": "Farmers who have applied our biochar"
+ },
+ "answers": [
+  {
+   "id": "I1",
+   "section": "Innovation",
+   "question": "Describe the problem and your solution. What is new about it?",
+   "answer": "In the semi-arid northeast of Brazil, farmers burn grape and mango prunings in the open and their sandy soils hold little water. Our trailer-mounted kilns convert prunings into biochar on the farm, with low smoke, and we blend it with local compost. Biochar raises soil water retention, so farmers irrigate less. What is new is that the kiln comes to the farm, so residue does not have to be transported, and that we sell carbon removal certificates to share income with farmers."
+  },
+  {
+   "id": "I2",
+   "section": "Innovation",
+   "question": "What is your unique value proposition compared with alternatives?",
+   "answer": "Imported soil conditioners are expensive and fixed biochar plants need residue to be transported. Our mobile kilns cost less per tonne and the farmer gets both the biochar and a share of carbon income."
+  },
+  {
+   "id": "I3",
+   "section": "Innovation",
+   "question": "How have you proven technical and commercial viability?",
+   "answer": "We have 22 kilns operating since 2022 and produced 6,300 tonnes of biochar in 2025. Field trials with a federal agricultural research unit showed 18% less irrigation water and 12% higher mango yields on treated plots (A1). Revenue reached USD 1.3 million in 2025, but we are still loss-making as we invest in kilns (A2)."
+  },
+  {
+   "id": "I4",
+   "section": "Innovation",
+   "question": "How has the market adopted your solution?",
+   "answer": "7,400 farmers have bought or received biochar. Two large fruit exporters require their supplier farms to use it. We have a waiting list in Bahia."
+  },
+  {
+   "id": "M1",
+   "section": "Impact",
+   "question": "How has your solution already improved lives? Give measured results.",
+   "answer": "Farmers using biochar irrigate less and get higher yields. Open burning of prunings, which causes respiratory illness, has fallen in our municipalities. Most farmers are smallholders with under 10 hectares."
+  },
+  {
+   "id": "M2",
+   "section": "Impact",
+   "question": "What environmental and economic impact has it delivered?",
+   "answer": "We estimate 15,000 tonnes of CO2e removed in 2025, of which 4,200 tonnes have been certified (A3). Farmers save on average 18% of irrigation water."
+  },
+  {
+   "id": "M3",
+   "section": "Impact",
+   "question": "How is your organisation resilient and well governed?",
+   "answer": "We are a young company with a board of four, including one investor director. Our 2025 accounts are audited; 2023 and 2024 are reviewed but not audited (A2). We raised a seed round in 2024 that covers 20 months of costs."
+  },
+  {
+   "id": "M4",
+   "section": "Impact",
+   "question": "How will you use the Prize money?",
+   "answer": "USD 320,000 for 10 new kilns, USD 150,000 for a farmer training programme, USD 80,000 for certification of carbon removal for all kilns and USD 50,000 for soil monitoring."
+  },
+  {
+   "id": "N1",
+   "section": "Inspiration",
+   "question": "How does your work reflect Sheikh Zayed's values of sustainability and human development?",
+   "answer": "Sheikh Zayed turned desert into farmland. We share that vision for Brazil's semi-arid region, where better soil means farming families can stay on their land."
+  },
+  {
+   "id": "N2",
+   "section": "Inspiration",
+   "question": "How does your work inspire others or get replicated elsewhere?",
+   "answer": "Our kiln design was shared with a Portuguese agricultural cooperative, and the state extension service has started teaching biochar use."
+  },
+  {
+   "id": "N3",
+   "section": "Inspiration",
+   "question": "How does your solution change behaviour in the wider community?",
+   "answer": "Farmers who used to burn prunings now collect them for the kilns, and neighbours ask to join after seeing the results."
+  }
+ ],
+ "impact_metrics": [
+  {
+   "id": "IM1",
+   "metric": "Farmers applying biochar",
+   "value": 7400,
+   "unit": "people",
+   "period": "2022-2025",
+   "evidence": "",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM2",
+   "metric": "Biochar produced",
+   "value": 6300,
+   "unit": "tonnes",
+   "period": "2025",
+   "evidence": "A2",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM3",
+   "metric": "Irrigation water saved on treated plots",
+   "value": 18,
+   "unit": "%",
+   "period": "2024 trial",
+   "evidence": "A1",
+   "kind": "environmental"
+  },
+  {
+   "id": "IM4",
+   "metric": "Certified carbon removal",
+   "value": 4200,
+   "unit": "tonnes CO2e",
+   "period": "2025",
+   "evidence": "A3",
+   "kind": "environmental"
+  }
+ ],
+ "financials": [
+  {
+   "year": 2023,
+   "revenue_usd": 410000,
+   "net_income_usd": -390000,
+   "total_assets_usd": 1200000,
+   "audited": false
+  },
+  {
+   "year": 2024,
+   "revenue_usd": 820000,
+   "net_income_usd": -260000,
+   "total_assets_usd": 2600000,
+   "audited": false
+  },
+  {
+   "year": 2025,
+   "revenue_usd": 1300000,
+   "net_income_usd": -110000,
+   "total_assets_usd": 3100000,
+   "audited": true
+  }
+ ],
+ "prize_plan": [
+  {
+   "item": "10 new mobile kilns",
+   "amount_usd": 320000
+  },
+  {
+   "item": "Farmer training programme",
+   "amount_usd": 150000
+  },
+  {
+   "item": "Carbon removal certification",
+   "amount_usd": 80000
+  },
+  {
+   "item": "Soil monitoring",
+   "amount_usd": 50000
+  }
+ ],
+ "attachments": [
+  {
+   "id": "A1",
+   "filename": "Federal_Research_Field_Trial_2024.pdf",
+   "title": "Field trial report with a federal agricultural research unit (2024)",
+   "text": "Two-season trial on 24 mango and grape plots (12 treated, 12 control) in Petrolina. Irrigation volume to maintain target soil moisture: 18% lower on biochar plots. Mango yield: 12% higher on treated plots (not significant for grapes). Trial limited to two seasons; long-term effects not yet measured."
+  },
+  {
+   "id": "A2",
+   "filename": "CarvaoVivo_Financials_2023-2025.pdf",
+   "title": "Financial statements 2023-2025",
+   "text": "2023 (reviewed): revenue USD 410,000; net loss 390,000. 2024 (reviewed): revenue 820,000; net loss 260,000. 2025 (audited): revenue 1,300,000; net loss 110,000; total assets 3,100,000. Biochar output 2025: 6,300 tonnes from 22 kilns."
+  },
+  {
+   "id": "A3",
+   "filename": "Carbon_Removal_Certificate_2025.pdf",
+   "title": "Carbon removal certificate 2025",
+   "text": "Certificate from a carbon removal registry: 4,200 tonnes CO2e of biochar carbon removal certified for 2025 production at 8 of 22 kilns. The remaining kilns have not yet been through certification."
+  }
+ ],
+ "video_url": "https://www.youtube.com/watch?v=carvao-vivo",
+ "declarations": {
+  "english": true,
+  "accurate": true,
+  "consent_to_checks": true
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "sample_id": "SYN-09",
+ "sample_quality": "Poor",
+ "organisation": {
+  "name": "PureStream Water Technologies Ltd",
+  "type": "SME",
+  "legal_form": "Private limited company",
+  "country": "Nigeria",
+  "hq_city": "Lagos",
+  "founded_year": 2012,
+  "years_operating": 8,
+  "registration_number": "NG-RC-1048875",
+  "employees": 1400,
+  "website": "https://purestream-water.example",
+  "previous_winner": false,
+  "stated_annual_revenue_usd": 14500000,
+  "principals": [
+   "K. O. Marlow",
+   "Bisi Adeyemi"
+  ],
+  "contact": {
+   "name": "Bisi Adeyemi",
+   "title": "Head of Partnerships",
+   "email": "bisi.adeyemi@purestream-water.example"
+  }
+ },
+ "category": "Water",
+ "solution": {
+  "name": "PureStream sachet and bottled water",
+  "tagline": "Affordable packaged drinking water for urban Nigeria",
+  "stage": "In market",
+  "trl": 9,
+  "markets": [
+   "Nigeria",
+   "Ghana"
+  ],
+  "customers_or_users": "Urban consumers and retailers"
+ },
+ "headline": {
+  "beneficiaries_total": 5000000,
+  "beneficiaries_description": "Consumers of our water"
+ },
+ "answers": [
+  {
+   "id": "I1",
+   "section": "Innovation",
+   "question": "Describe the problem and your solution. What is new about it?",
+   "answer": "Many Nigerians lack safe tap water. PureStream produces sachet and bottled water in four factories using reverse osmosis. We are introducing a new biodegradable sachet."
+  },
+  {
+   "id": "I2",
+   "section": "Innovation",
+   "question": "What is your unique value proposition compared with alternatives?",
+   "answer": "We offer quality water at low prices with a strong brand and distribution network across Lagos and Ogun states."
+  },
+  {
+   "id": "I3",
+   "section": "Innovation",
+   "question": "How have you proven technical and commercial viability?",
+   "answer": "We have operated for many years and are one of the largest producers in the region. Our biodegradable sachet is in testing."
+  },
+  {
+   "id": "I4",
+   "section": "Innovation",
+   "question": "How has the market adopted your solution?",
+   "answer": "We sell millions of sachets a day through 9,000 retailers."
+  },
+  {
+   "id": "M1",
+   "section": "Impact",
+   "question": "How has your solution already improved lives? Give measured results.",
+   "answer": "Five million people drink our water every month, which improves their health and reduces waterborne disease."
+  },
+  {
+   "id": "M2",
+   "section": "Impact",
+   "question": "What environmental and economic impact has it delivered?",
+   "answer": "Our new sachet will reduce plastic waste. We employ 1,400 people."
+  },
+  {
+   "id": "M3",
+   "section": "Impact",
+   "question": "How is your organisation resilient and well governed?",
+   "answer": "We are a well-established company with a strong management team. We have had challenges in the last two years due to currency devaluation."
+  },
+  {
+   "id": "M4",
+   "section": "Impact",
+   "question": "How will you use the Prize money?",
+   "answer": "We will use the Prize to build a new factory line for biodegradable sachets and for working capital."
+  },
+  {
+   "id": "N1",
+   "section": "Inspiration",
+   "question": "How does your work reflect Sheikh Zayed's values of sustainability and human development?",
+   "answer": "Water is life, and we provide water to millions, as Sheikh Zayed would have wanted."
+  },
+  {
+   "id": "N2",
+   "section": "Inspiration",
+   "question": "How does your work inspire others or get replicated elsewhere?",
+   "answer": "Other companies follow our lead in the market."
+  },
+  {
+   "id": "N3",
+   "section": "Inspiration",
+   "question": "How does your solution change behaviour in the wider community?",
+   "answer": "Consumers trust our brand and choose safe packaged water."
+  }
+ ],
+ "impact_metrics": [
+  {
+   "id": "IM1",
+   "metric": "Monthly consumers",
+   "value": 1800000,
+   "unit": "people",
+   "period": "2025",
+   "evidence": "",
+   "kind": "beneficiaries"
+  },
+  {
+   "id": "IM2",
+   "metric": "Sachets sold per day",
+   "value": 3200000,
+   "unit": "sachets",
+   "period": "2025",
+   "evidence": "",
+   "kind": "outcome"
+  },
+  {
+   "id": "IM3",
+   "metric": "Retail outlets",
+   "value": 9000,
+   "unit": "outlets",
+   "period": "2025",
+   "evidence": "A1",
+   "kind": "outcome"
+  }
+ ],
+ "financials": [
+  {
+   "year": 2023,
+   "revenue_usd": 18200000,
+   "net_income_usd": -1400000,
+   "total_assets_usd": 21000000,
+   "audited": true
+  },
+  {
+   "year": 2024,
+   "revenue_usd": 12900000,
+   "net_income_usd": -2600000,
+   "total_assets_usd": 17800000,
+   "audited": true
+  },
+  {
+   "year": 2025,
+   "revenue_usd": 10600000,
+   "net_income_usd": -3100000,
+   "total_assets_usd": 15100000,
+   "audited": false
+  }
+ ],
+ "prize_plan": [
+  {
+   "item": "Biodegradable sachet production line",
+   "amount_usd": 450000
+  },
+  {
+   "item": "Working capital",
+   "amount_usd": 250000
+  }
+ ],
+ "attachments": [
+  {
+   "id": "A1",
+   "filename": "PureStream_Company_Profile.pdf",
+   "title": "Company profile brochure",
+   "text": "PureStream Water Technologies: quality you can trust. Four factories in Lagos and Ogun. 9,000 retail partners. NAFDAC-registered products. Our leadership: K. O. Marlow, Chairman; Bisi Adeyemi, Head of Partnerships. Biodegradable sachet: laboratory testing with a materials supplier, results expected 2027."
+  },
+  {
+   "id": "A2",
+   "filename": "PureStream_Factory_Photos.zip",
+   "title": "Factory photographs",
+   "text": "Photographs of the Ikeja and Sango Ota factories (images only, captions: bottling line, RO plant, warehouse)."
+  }
+ ],
+ "video_url": "https://www.facebook.com/purestream/videos/1",
+ "declarations": {
+  "english": true,
+  "accurate": true,
+  "consent_to_checks": true
+ }
+}

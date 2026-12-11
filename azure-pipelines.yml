@@ -1,0 +1,127 @@
+# Azure DevOps pipeline: test, then deploy the prototype to Azure.
+#
+# One-off setup in Azure DevOps (see README, "Azure DevOps"):
+#   1. An Azure Resource Manager service connection (workload identity federation) with Contributor and
+#      User Access Administrator (or Role Based Access Control Administrator) on the target resource group
+#      or subscription. Put its name in the azureServiceConnection parameter below or override at queue time.
+#   2. A variable group named "zsp-prototype" with:
+#        RESOURCE_GROUP     e.g. rg-zsp-prototype
+#        LOCATION           e.g. uaenorth (a region that offers Flex Consumption)
+#        BASE_NAME          e.g. zspproto
+#        ENTRA_CLIENT_ID    from scripts/setup-entra.sh / .ps1
+#        ANTHROPIC_API_KEY  marked SECRET (or link the group to Key Vault). Leave out to run simulated.
+#   3. An environment named "zsp-prototype" (add an approval check there if you want a manual gate).
+# The pipeline never prints or stores the key; it goes straight into Key Vault.
+
+trigger:
+  branches:
+    include: [main]
+  paths:
+    exclude: ['*.md']
+
+pr:
+  branches:
+    include: [main]
+
+parameters:
+  - name: azureServiceConnection
+    displayName: Azure service connection
+    type: string
+    default: zsp-prototype-azure
+  - name: deployInfra
+    displayName: Deploy infrastructure (Bicep)
+    type: boolean
+    default: true
+
+variables:
+  - group: zsp-prototype
+  - name: pythonVersion
+    value: '3.11'
+
+stages:
+  - stage: Build
+    displayName: Build and test
+    jobs:
+      - job: Test
+        pool:
+          vmImage: ubuntu-latest
+        steps:
+          - task: UsePythonVersion@0
+            inputs:
+              versionSpec: $(pythonVersion)
+          - script: |
+              python -m pip install --upgrade pip
+              pip install -r api/requirements.txt pytest
+            displayName: Install dependencies
+          - script: python -m pytest -q --junitxml=test-results.xml
+            displayName: Run tests
+            env:
+              ANTHROPIC_API_KEY: ''   # tests never call Claude
+          - task: PublishTestResults@2
+            condition: succeededOrFailed()
+            inputs:
+              testResultsFiles: test-results.xml
+              testRunTitle: Prize screening unit tests
+          - script: az bicep build --file infra/main.bicep --stdout > /dev/null
+            displayName: Validate Bicep
+          - task: ArchiveFiles@2
+            displayName: Package function app
+            inputs:
+              rootFolderOrFile: api
+              includeRootFolder: false
+              archiveType: zip
+              archiveFile: $(Build.ArtifactStagingDirectory)/app.zip
+          - publish: $(Build.ArtifactStagingDirectory)/app.zip
+            artifact: app
+
+  - stage: Deploy
+    displayName: Deploy to Azure
+    dependsOn: Build
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'), ne(variables['Build.Reason'], 'PullRequest'))
+    jobs:
+      - deployment: Deploy
+        environment: zsp-prototype
+        pool:
+          vmImage: ubuntu-latest
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - checkout: self
+                - download: current
+                  artifact: app
+                - task: AzureCLI@2
+                  displayName: Infrastructure and Anthropic key
+                  inputs:
+                    azureSubscription: ${{ parameters.azureServiceConnection }}
+                    scriptType: bash
+                    scriptLocation: scriptPath
+                    scriptPath: scripts/deploy.sh
+                  env:
+                    RESOURCE_GROUP: $(RESOURCE_GROUP)
+                    LOCATION: $(LOCATION)
+                    BASE_NAME: $(BASE_NAME)
+                    ENTRA_CLIENT_ID: $(ENTRA_CLIENT_ID)
+                    ANTHROPIC_API_KEY: $(ANTHROPIC_API_KEY)
+                    SKIP_INFRA: ${{ iif(parameters.deployInfra, '0', '1') }}
+                    SKIP_CODE: '1'          # code goes out in the next step from the tested artifact
+                    UPDATE_REDIRECT: '0'    # the pipeline identity has no Graph rights; deploy.sh run once by hand does it
+                - task: AzureCLI@2
+                  displayName: Deploy code (remote build)
+                  inputs:
+                    azureSubscription: ${{ parameters.azureServiceConnection }}
+                    scriptType: bash
+                    scriptLocation: inlineScript
+                    inlineScript: |
+                      set -euo pipefail
+                      APP=$(az deployment group show -g "$RESOURCE_GROUP" -n zsp-infra --query properties.outputs.functionAppName.value -o tsv)
+                      URL=$(az deployment group show -g "$RESOURCE_GROUP" -n zsp-infra --query properties.outputs.appUrl.value -o tsv)
+                      az functionapp deployment source config-zip -g "$RESOURCE_GROUP" -n "$APP" --src "$(Pipeline.Workspace)/app/app.zip" --build-remote true -o none
+                      for i in $(seq 1 20); do
+                        code=$(curl -s -o /dev/null -w '%{http_code}' "$URL/api/config" || true)
+                        [ "$code" = "200" ] && { echo "Smoke test passed: $URL"; exit 0; }
+                        sleep 15
+                      done
+                      echo "##vso[task.logissue type=error]$URL/api/config did not return 200"; exit 1
+                  env:
+                    RESOURCE_GROUP: $(RESOURCE_GROUP)
